@@ -1,0 +1,13 @@
+.splash-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+}
+
+.splash-title {
+  font-size: 2.5rem;
+  font-weight: bold;
+}
