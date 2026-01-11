@@ -1,5 +1,5 @@
 import React from "react";
-import SocialLoginButton from "./SocialLoginButton";
+import SocialLoginButton from "../SocialLoginButton/SocialLoginButton";
 import { FaGoogle, FaFacebook } from "react-icons/fa";
 import "./LoginScreen.css";
 
